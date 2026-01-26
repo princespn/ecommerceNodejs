@@ -14,5 +14,5 @@ const connectDatabase = async () => {
     process.exit(1); // Stop app if DB fails
   }
 };
-
+//mongoose.connection.createCollection("user");
 module.exports = connectDatabase;
