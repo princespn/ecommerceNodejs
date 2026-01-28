@@ -5,6 +5,8 @@ const cookieParser = require('cookie-parser');
 const fileUpload = require('express-fileupload');
 const cors = require('cors');
 const user = require('./src/routes/user.routes');
+const product = require('./src/routes/product.routes');
+
 const app = express();
 
 app.use(express.json());
@@ -28,6 +30,8 @@ app.use(
 
 
 app.use('/api/v1', user);
+app.use('/api/v1', product);
+
 
 
 if (process.env.NODE_ENV === "production") {
